@@ -7326,7 +7326,7 @@
     "provinceCode": "32",
     "province": "江苏省",
     "city": "无锡市",
-    "zipCode": "215300",
+    "zipCode": "214000",
     "pinyin": "xin wu"
   },
   {
@@ -7396,7 +7396,7 @@
     "provinceCode": "32",
     "province": "江苏省",
     "city": "徐州市",
-    "zipCode": "999999",
+    "zipCode": "221100",
     "pinyin": "tong shan"
   },
   {
@@ -7606,7 +7606,7 @@
     "provinceCode": "32",
     "province": "江苏省",
     "city": "南通市",
-    "zipCode": "999999",
+    "zipCode": "226300",
     "pinyin": "tong zhou"
   },
   {
@@ -9116,7 +9116,7 @@
     "provinceCode": "34",
     "province": "安徽省",
     "city": "芜湖市",
-    "zipCode": "340202",
+    "zipCode": "241000",
     "pinyin": "jing hu"
   },
   {
@@ -13876,7 +13876,7 @@
     "provinceCode": "41",
     "province": "河南省",
     "city": "新乡市",
-    "zipCode": "4453011",
+    "zipCode": "453003",
     "pinyin": "feng quan"
   },
   {
@@ -14820,7 +14820,7 @@
     "pinyin": "xin cai"
   },
   {
-    "code": "419001000",
+    "code": "419001",
     "name": "济源市",
     "cityCode": "419001",
     "provinceCode": "41",
@@ -15820,7 +15820,7 @@
     "pinyin": "he feng"
   },
   {
-    "code": "429004000",
+    "code": "429004",
     "name": "仙桃市",
     "cityCode": "429004",
     "provinceCode": "42",
@@ -15830,7 +15830,7 @@
     "pinyin": "xian tao"
   },
   {
-    "code": "429005000",
+    "code": "429005",
     "name": "潜江市",
     "cityCode": "429005",
     "provinceCode": "42",
@@ -15840,7 +15840,7 @@
     "pinyin": "qian jiang"
   },
   {
-    "code": "429006000",
+    "code": "429006",
     "name": "天门市",
     "cityCode": "429006",
     "provinceCode": "42",
@@ -15850,7 +15850,7 @@
     "pinyin": "tian men"
   },
   {
-    "code": "429021000",
+    "code": "429021",
     "name": "神农架林区",
     "cityCode": "429021",
     "provinceCode": "42",
@@ -16156,7 +16156,7 @@
     "provinceCode": "43",
     "province": "湖南省",
     "city": "衡阳市",
-    "zipCode": "430422",
+    "zipCode": "421100",
     "pinyin": "heng nan"
   },
   {
@@ -16486,7 +16486,7 @@
     "provinceCode": "43",
     "province": "湖南省",
     "city": "常德市",
-    "zipCode": "451700",
+    "zipCode": "415700",
     "pinyin": "tao yuan"
   },
   {
@@ -19540,7 +19540,7 @@
     "pinyin": "dan zhou"
   },
   {
-    "code": "469001000",
+    "code": "469001",
     "name": "五指山市",
     "cityCode": "469001",
     "provinceCode": "46",
@@ -19550,7 +19550,7 @@
     "pinyin": "wu zhi shan"
   },
   {
-    "code": "469002000",
+    "code": "469002",
     "name": "琼海市",
     "cityCode": "469002",
     "provinceCode": "46",
@@ -19560,7 +19560,7 @@
     "pinyin": "qiong hai"
   },
   {
-    "code": "469005000",
+    "code": "469005",
     "name": "文昌市",
     "cityCode": "469005",
     "provinceCode": "46",
@@ -19570,7 +19570,7 @@
     "pinyin": "wen chang"
   },
   {
-    "code": "469006000",
+    "code": "469006",
     "name": "万宁市",
     "cityCode": "469006",
     "provinceCode": "46",
@@ -19580,7 +19580,7 @@
     "pinyin": "wan ning"
   },
   {
-    "code": "469007000",
+    "code": "469007",
     "name": "东方市",
     "cityCode": "469007",
     "provinceCode": "46",
@@ -19590,7 +19590,7 @@
     "pinyin": "dong fang"
   },
   {
-    "code": "469021000",
+    "code": "469021",
     "name": "定安县",
     "cityCode": "469021",
     "provinceCode": "46",
@@ -19600,7 +19600,7 @@
     "pinyin": "ding an"
   },
   {
-    "code": "469022000",
+    "code": "469022",
     "name": "屯昌县",
     "cityCode": "469022",
     "provinceCode": "46",
@@ -19610,7 +19610,7 @@
     "pinyin": "tun chang"
   },
   {
-    "code": "469023000",
+    "code": "469023",
     "name": "澄迈县",
     "cityCode": "469023",
     "provinceCode": "46",
@@ -19620,7 +19620,7 @@
     "pinyin": "cheng mai"
   },
   {
-    "code": "469024000",
+    "code": "469024",
     "name": "临高县",
     "cityCode": "469024",
     "provinceCode": "46",
@@ -19630,7 +19630,7 @@
     "pinyin": "lin gao"
   },
   {
-    "code": "469025000",
+    "code": "469025",
     "name": "白沙黎族自治县",
     "cityCode": "469025",
     "provinceCode": "46",
@@ -19640,7 +19640,7 @@
     "pinyin": "bai sha"
   },
   {
-    "code": "469026000",
+    "code": "469026",
     "name": "昌江黎族自治县",
     "cityCode": "469026",
     "provinceCode": "46",
@@ -19650,7 +19650,7 @@
     "pinyin": "chang jiang"
   },
   {
-    "code": "469027000",
+    "code": "469027",
     "name": "乐东黎族自治县",
     "cityCode": "469027",
     "provinceCode": "46",
@@ -19660,7 +19660,7 @@
     "pinyin": "le dong"
   },
   {
-    "code": "469028000",
+    "code": "469028",
     "name": "陵水黎族自治县",
     "cityCode": "469028",
     "provinceCode": "46",
@@ -19670,7 +19670,7 @@
     "pinyin": "ling shui"
   },
   {
-    "code": "469029000",
+    "code": "469029",
     "name": "保亭黎族苗族自治县",
     "cityCode": "469029",
     "provinceCode": "46",
@@ -19680,7 +19680,7 @@
     "pinyin": "bao ting"
   },
   {
-    "code": "469030000",
+    "code": "469030",
     "name": "琼中黎族苗族自治县",
     "cityCode": "469030",
     "provinceCode": "46",
